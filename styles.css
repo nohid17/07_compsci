@@ -1,0 +1,78 @@
+@font-face {
+    font-family: Thefont;
+    src: url(arcadeclassic.regular.ttf);
+    font-weight: bold;
+}
+
+html {
+    padding: 0;
+    margin: 0;
+    
+}
+
+.container {
+    width: 1500px;
+    /* background-color: rgb(0, 102, 255); */
+    margin: 0 auto;
+    height: 100vh;
+    box-sizing: border-box;
+    padding: 0 20px;
+}
+
+header {
+    text-align: center;
+    font-family: Thefont;
+    font-size: 300%;
+    color: #eeff41;
+}
+
+.navText {
+    font-family: Thefont;
+    list-style: none;
+    color: #eeff41;
+    font-size: 3rem;
+    border: 1px solid #eeff41;
+    padding: 20px 30px;
+    margin-top: 20px;
+}
+
+.navColor {
+    color: #eeff41;
+    text-decoration: none;
+}
+
+.alignNav {
+    display: flex;
+    justify-content: space-around;
+}
+
+.hicons {
+    border: 1px solid grey;
+    padding: 10px;
+}
+
+body {
+    background-color: black;
+    background-image: url(images/cs_club_background_image.webp);
+    background-repeat: repeat;
+    background-size: cover;
+}
+
+section {
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.wfont {
+    font-family: Thefont;
+    font-size: 500%;
+    margin: 10px;
+}
+
+
+@media(max-width:500px) {
+    .alignNav {
+        flex-direction: column;
+    }
+}
